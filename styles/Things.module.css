@@ -1,0 +1,21 @@
+.things {
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+}
+.title {
+  line-height: 1.1;
+}
+.description {
+  margin-top: 0.75rem;
+  max-width: 36rem;
+  line-height: 1.5;
+  color: #d1d1d1;
+}
+.list {
+  list-style: none;
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: 1.5rem;
+}

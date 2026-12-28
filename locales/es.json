@@ -22,5 +22,14 @@
   },
   "meta": {
     "description": "Fullstack developer"
+  },
+  "things": {
+    "description": "Juegos, experimentos visuales y herramientas chicas que hago por gusto. Todo corre en el navegador.",
+    "code": "Ver código",
+    "type": {
+      "game": "Juego",
+      "visual": "Experimento visual",
+      "tool": "Herramienta"
+    }
   }
 }

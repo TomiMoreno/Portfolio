@@ -19,3 +19,8 @@ yarn dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+
+## Things
+
+[things.tomimoreno.com](https://things.tomimoreno.com) shows `pages/things.js`. The list, the covers and most of the projects live in the [things](https://github.com/TomiMoreno/things) repo, so new projects are added there. The rules for the subdomain are in `next.config.js`.
