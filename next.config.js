@@ -11,6 +11,25 @@ module.exports = {
   },
   async redirects() {
     return [
+      // The gallery is gone: its projects are listed in things
+      {
+        source: "/en/gallery",
+        destination: "https://things.tomimoreno.com/",
+        permanent: false,
+        locale: false,
+      },
+      {
+        source: "/es/gallery",
+        destination: "https://things.tomimoreno.com/es",
+        permanent: false,
+        locale: false,
+      },
+      {
+        source: "/:locale(en|es)/project/:file(waves-v[12]\\.html)",
+        destination: "/:file",
+        permanent: false,
+        locale: false,
+      },
       {
         source: "/en/things",
         has: onPortfolio,

@@ -1,4 +1,3 @@
-import { useTranslations } from "next-intl";
 import Link from "next/link";
 import { useRouter } from "next/router";
 import styles from "../styles/components/Navbar.module.css";
@@ -12,7 +11,6 @@ const NAVBAR_LINKS = [
 ];
 
 export default function Navbar() {
-  const t = useTranslations("header");
   const router = useRouter();
 
   const route = router.pathname;
@@ -37,14 +35,6 @@ export default function Navbar() {
         className={styles.navToggle}
       ></input>
       <ul className={styles.list}>
-        <li>
-          <Link
-            className={styles.listElement}
-            href={`${site}/gallery`}
-          >
-            {t("gallery")}
-          </Link>
-        </li>
         <li>
           <Link
             className={styles.listElement}
