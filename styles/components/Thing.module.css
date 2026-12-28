@@ -1,0 +1,68 @@
+.thing {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 20px;
+  background: rgb(0 0 0 / 61%);
+  box-shadow: 1px 1px 6px 1px rgb(69 69 69 / 50%);
+  transition: box-shadow 0.25s ease-out;
+}
+.thing:hover,
+.thing:focus-within {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+.cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  background: var(--primary-dark);
+}
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 1rem 1.25rem 0.75rem;
+}
+.meta {
+  font-size: 0.875rem;
+  color: #a8a8a8;
+}
+.title {
+  font-size: 1.375rem;
+}
+/* The title link covers the whole card */
+.link {
+  outline: none;
+}
+.link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.description {
+  flex: 1;
+  line-height: 1.5;
+  color: #d1d1d1;
+}
+.code {
+  position: relative;
+  z-index: 1;
+  margin-left: -0.5rem;
+  padding: 0.65rem 0.5rem;
+  font-size: 0.875rem;
+  color: #a8a8a8;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.code:hover {
+  color: var(--accent);
+}
+.code:focus-visible {
+  outline: 2px solid var(--accent);
+  border-radius: 6px;
+}

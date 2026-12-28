@@ -22,5 +22,14 @@
   },
   "meta": {
     "description": "Fullstack developer"
+  },
+  "things": {
+    "description": "Games, visual experiments and small tools I make for fun. They all run in the browser.",
+    "code": "View code",
+    "type": {
+      "game": "Game",
+      "visual": "Visual experiment",
+      "tool": "Tool"
+    }
   }
 }
